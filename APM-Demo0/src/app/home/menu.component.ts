@@ -7,6 +7,7 @@ import { AuthService } from '../user/auth.service';
   selector: 'pm-menu',
   templateUrl: './menu.component.html'
 })
+//added comments
 export class MenuComponent implements OnInit {
   pageTitle = 'Acme Product Management';
 
